@@ -2,7 +2,7 @@
 //  main.c
 //  pract6
 //
-//  Created by 尹健 on 2026/8/24.
+//  Created by jyjy on 2026/8/24.
 //
 
 #include <stdio.h>
